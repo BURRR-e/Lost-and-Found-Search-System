@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lost and Found | Dashboard</title>
-    
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    
+
     <link rel="stylesheet" href="/style/style.css">
     <link rel="stylesheet" href="/style/navigation.css">
     <link rel="stylesheet" href="/style/display.css">
-    
+
 </head>
 <body>
 
@@ -24,36 +24,41 @@
             <h2>Lost and Found</h2>
             <i class="fa-solid fa-bars" id="navMenu"></i>
         </div>
-        
+
         <div class="nav-links">
-            <a href="../home.html">
+            <a href="home.html">
                 <i class="fa-solid fa-house"></i>
                 <span>Home</span>
             </a>
-            
-            <a href="dashboard.html">
+
+            <a href="/page/dashboard.html">
                 <i class="fa-solid fa-table-columns"></i>
                 <span>Dashboard</span>
             </a>
-            
-            <a href="report.html">
+
+            <a href="/page/report.html">
                 <i class="fa-solid fa-file-lines"></i>
                 <span>Report Item</span>
             </a>
-            
-            <a href="claims.html">
+
+            <a href="/page/claims.html">
                 <i class="fa-solid fa-hand-holding"></i>
                 <span>My Claims</span>
             </a>
-            
-            <a href="contact.html">
+
+            <a href="/page/contact.html">
                 <i class="fa-solid fa-headset"></i>
                 <span>Contact</span>
             </a>
-            
-            <a href="account.html">
+
+            <a href="/page/account.html">
                 <i class="fa-solid fa-user"></i>
                 <span>Account</span>
+            </a>
+
+            <a href="/admin/reportHandler.html">
+                <i class="fa-solid fa-user-shield"></i>
+                <span>Admin Panel</span>
             </a>
         </div>
     </nav>
@@ -79,7 +84,7 @@
                     <option value="">All Categories</option>
                     <option value="school-supplies">School Supplies</option>
                     <option value="electronics">Electronics</option>
-                    <option value="personal">Personal Belongings</option>
+                    <option value="personal-belongings">Personal Belongings</option>
                     <option value="clothing">Clothing</option>
                     <option value="others">Others</option>
                 </select>
@@ -96,6 +101,12 @@
                 </select>
             </div>
 
+            <div>
+                <label for="mine">
+                    <input type="checkbox" id="mine" name="mine"> Show only my reports
+                </label>
+            </div>
+
             <button type="submit">Search</button>
             <button type="reset">Clear</button>
         </form>
@@ -104,15 +115,15 @@
     <div>
         <h2>Reported Items</h2>
         <div id="confirm-report">
-            
+
         </div>
-        
+
     </div>
 
     <footer>
         <p>&copy; 2026 School Lost and Found System</p>
     </footer>
-    
+
     <script src="/script/navigation.js"></script>
     <script src="/script/dashboard.js"></script>
 
